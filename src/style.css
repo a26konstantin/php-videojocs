@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+nav a {
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin: 0 5px;
+    font-weight: bold;
+}
+nav a:hover {
+    background-color: #0056b3;
+}
+.cataleg {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.targeta {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.targeta h2 {
+    font-size: 1.2rem;
+    margin-top: 0;
+}
+.etiqueta {
+    display: inline-block;
+    background-color: #e2e3e5;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+}
+.estoc-ok {
+    color: #28a745;
+    font-weight: bold;
+}
+.estoc-esgotat {
+    color: #dc3545;
+    font-weight: bold;
+}
